@@ -2,9 +2,9 @@
 
 <h1 align="center">리그톡</h1>
 
-<p align="center">FM27 세이브를 읽어 내 리그 감독들이 떠드는 가상 단톡방을 보여주는 팬 제작 맥 앱</p>
+<p align="center">FM27 세이브를 읽어 내 리그 감독들이 떠드는 가상 단톡방을 보여주는 팬 제작 앱</p>
 
-<p align="center"><b><a href="https://github.com/protractor7270/fm27-manager-chat/releases/latest/download/LeagueTalk-Mac.zip">맥용 다운로드 (약 127MB)</a></b></p>
+<p align="center"><b><a href="https://github.com/protractor7270/fm27-manager-chat/releases/latest/download/LeagueTalk-Mac.zip">맥용 다운로드</a></b> · <b><a href="https://github.com/protractor7270/fm27-manager-chat/releases/latest/download/LeagueTalk-Windows.zip">윈도우용 다운로드</a></b></p>
 
 ## 이런 게 됩니다
 
@@ -17,7 +17,8 @@
 
 ## 필요한 것
 
-* 애플 실리콘 맥(M1 이상)과 Football Manager 27. 윈도우는 준비 중입니다
+* Football Manager 27
+* 애플 실리콘 맥(M1 이상) 또는 윈도우 10, 11 (64비트)
 * 아래 중 하나
   * ChatGPT 계정 (Codex)
   * 구글 계정 (Antigravity CLI)
@@ -26,14 +27,22 @@
 
 ## 설치
 
+### 맥
+
 1. 압축을 풀고 LeagueTalk.app을 응용 프로그램 폴더로 옮깁니다. 한국어 맥에서는 "리그톡"으로 보입니다
 2. 앱을 엽니다. "확인되지 않은 개발자" 경고가 뜨면 닫습니다
 3. 맥의 시스템 설정 → 개인정보 보호 및 보안에서 "그래도 열기"를 누릅니다
-4. 앱 안내에 따라 AI 연결 → 세이브 연결 → 리그 확인을 마치면 단톡방이 열립니다
+
+### 윈도우
+
+1. 압축을 먼저 풉니다. 압축을 풀지 않고 열면 실행되지 않습니다
+2. LeagueTalk.exe를 엽니다. "Windows의 PC 보호" 창이 뜨면 추가 정보 → 실행을 누릅니다
+
+앱을 열면 AI 연결 → 세이브 연결 → 리그 확인 순서로 안내하고, 마치면 단톡방이 열립니다.
 
 ## 자동 저장을 켜주세요
 
-게임이 저장될 때마다 새 소식을 읽습니다. 게임 환경 설정에서 자동 저장을 켜고, 간격은 매일을 권장합니다. 경기 직후 반응을 바로 보고 싶으면 경기 후로 바꾸세요.
+게임이 저장될 때마다 새 소식을 읽습니다. 게임 환경 설정에서 자동 저장을 켜고, 간격은 매주를 권장합니다. 경기 직후 반응을 바로 보고 싶으면 경기 후로 바꾸세요.
 
 ## 개인정보와 비용
 
