@@ -1,1 +1,56 @@
-# fm27-manager-chat
+<p align="center"><img src="LeagueTalk-Icon.png" width="140" alt="리그톡 아이콘"></p>
+
+<h1 align="center">리그톡</h1>
+
+<p align="center">FM27 세이브를 읽어 내 리그 감독들이 떠드는 가상 단톡방을 보여주는 팬 제작 맥 앱</p>
+
+<p align="center"><b><a href="https://github.com/protractor7270/fm27-manager-chat/releases/latest/download/LeagueTalk-Mac.zip">맥용 다운로드 (약 127MB)</a></b></p>
+
+## 이런 게 됩니다
+
+* 경기 결과, 이적, 경질, 순위 변동을 보고 감독들이 알아서 떠듭니다
+* 나도 감독으로 대화에 낄 수 있습니다
+* 경질되면 퇴장하고, 새 감독이 오면 들어옵니다
+* 리그를 옮기면 새 리그 단톡방에 초대됩니다
+* 말투는 존댓말, 반말, 매운맛 중에 고릅니다. 매운맛은 욕설이 나오고 감독 이름과 사진이 숨겨집니다
+* 페이스팩이 있으면 감독 사진이 프로필로 뜹니다
+
+## 필요한 것
+
+* 애플 실리콘 맥(M1 이상)과 Football Manager 27. 윈도우는 준비 중입니다
+* 아래 중 하나
+  * ChatGPT 계정 (Codex)
+  * 구글 계정 (Antigravity CLI)
+  * Gemini API 키 (만 18세 이상)
+  * Claude API 키 (유료)
+
+## 설치
+
+1. 압축을 풀고 LeagueTalk.app을 응용 프로그램 폴더로 옮깁니다. 한국어 맥에서는 "리그톡"으로 보입니다
+2. 앱을 엽니다. "확인되지 않은 개발자" 경고가 뜨면 닫습니다
+3. 맥의 시스템 설정 → 개인정보 보호 및 보안에서 "그래도 열기"를 누릅니다
+4. 앱 안내에 따라 AI 연결 → 세이브 연결 → 리그 확인을 마치면 단톡방이 열립니다
+
+## 자동 저장을 켜주세요
+
+게임이 저장될 때마다 새 소식을 읽습니다. 게임 환경 설정에서 자동 저장을 켜고, 간격은 매주를 권장합니다. 경기 직후 반응을 바로 보고 싶으면 경기 후로 바꾸세요.
+
+## 개인정보와 비용
+
+* 앱은 무료지만, 대화는 연결한 AI 계정의 사용량이나 API 요금을 씁니다
+* 세이브 파일은 읽기만 하고 수정하지 않으며, 컴퓨터 밖으로 보내지 않습니다
+* 대화를 만들 때 세이브에서 뽑은 리그 소식, 최근 대화, 직접 넣은 기사와 스크린샷은 연결한 AI 회사로 전송됩니다
+* API 키는 내 컴퓨터에만 암호화해 저장합니다
+* 감독 사진과 "나와의 채팅" 메모는 전송하지 않습니다
+
+## 알림
+
+시험판이라 버그가 있을 수 있고, FM27 업데이트에 따라 세이브를 못 읽을 수 있습니다. 문제가 생기면 [Issues](https://github.com/protractor7270/fm27-manager-chat/issues)에 남겨주세요.
+
+대화는 모두 AI가 지어낸 가상의 내용이며 실제 인물의 발언이 아닙니다. Sports Interactive, SEGA, OpenAI, Google, Anthropic과 관련이 없는 개인 제작 앱입니다.
+
+## 사용한 오픈소스
+
+[fmsave](https://pypi.org/project/fmsave/) (MIT, Randal S. Olson), [Pyodide](https://pyodide.org) (MPL 2.0), Python 표준 라이브러리 (PSF), [Electron](https://www.electronjs.org) (MIT)
+
+라이선스 전문은 앱과 함께 받는 licenses 폴더에 있습니다.
